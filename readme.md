@@ -2,9 +2,9 @@ Proyecto ACD
 
 Creadores:
 
-Sara Paulina Pabón Porras
-Laura Catalina Arias Jaramillo
-Marlon Adrian Monsalve Franco
-Sergio Andrés Moreno Ceballos
-Eduard Alexander Cordoba Gualmatan
+Sara Paulina Pabón Porras\n
+Laura Catalina Arias Jaramillo\n
+Marlon Adrian Monsalve Franco\n
+Sergio Andrés Moreno Ceballos\n
+Eduard Alexander Cordoba Gualmatan\n
 
